@@ -1,4 +1,5 @@
 <?php
+
 function get_derniers_articles() {
     return [
         [
