@@ -1,10 +1,10 @@
 <?php 
 function get_derniers_articles(){
-    $articles=__DIR__."/hdata/articles.json";
+    $articles=__DIR__."/data/articles.json";
 
 
     if(!file_exists($articles)){
-        return "  est non trouver ";
+        return " fichier introuvable ";
     }
 
     $lecture_articles=file_get_contents($articles);
