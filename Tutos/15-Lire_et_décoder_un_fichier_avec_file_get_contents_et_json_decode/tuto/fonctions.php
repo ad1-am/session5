@@ -4,7 +4,7 @@ function get_derniers_articles(){
 
 
     if(!file_exists($articles)){
-        return " non trouver ";
+        return "  est non trouver ";
     }
 
     $lecture_articles=file_get_contents($articles);
